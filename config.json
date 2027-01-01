@@ -35,5 +35,9 @@
     "repo": "MorpheApp/morphe-desktop",
     "branch": "main"
   },
-  "download_urls": {}
+  "download_urls": {
+    "com.community.oneroom": {
+      "4.0.03.1020.03": "https://github.com/Ripu-B/AutoMorpheBuilder/releases/download/base-apks-moviebox-4.0.03.1020.03/MovieBox-4.0.03.1020.03.apk"
+    }
+  }
 }
