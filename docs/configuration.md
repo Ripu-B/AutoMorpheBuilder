@@ -105,7 +105,7 @@ Short identifier used in:
 
 - Release tag: `<name>-v<base-version>-<patches-version>` (e.g. `youtube-v20.44.38-v1.24.0-dev.8`).
 - Artifact filename: `<name>-v<base-version>-<patches-version>.apk`.
-- Obtainium Release Tag Filter: `^<name>`.
+- Obtainium Release Tag Filter: `^<name>` (or `^<name>[ -]v[0-9]` when a package-remapping app is configured). Generated links also set `versionDetection: false`, because tags include the patch version while the installed APK's version name does not — see [Obtainium not finding updates](troubleshooting.md#obtainium-not-finding-updates).
 - APK cache key: `apk-<appId>-<version>-<run_id>-<run_attempt>`; the newest entry for the version is restored.
 
 Must be unique across `patch_repos`. The schema enforces `^[a-z0-9][a-z0-9-]*$`; the semantic validator rejects duplicate names.

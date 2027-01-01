@@ -6,12 +6,18 @@
  *
  * Generates the Releases & Obtainium table from `config.json patch_repos`.
  *
- * The Obtainium "Add to" column reproduces the exact deep-link structure
- * hardcoded in README.md historically (verify against the 8 existing
- * entries; the byte-for-byte test in `__tests__/generate-readme-tables.test.js`
- * pins the encoding so a future refactor cannot silently change it).
+ * The Obtainium "Add to" column uses the deep-link structure pinned by the
+ * byte-for-byte test in `__tests__/generate-readme-tables.test.js`, so a
+ * future refactor cannot silently change the encoding.
  *
- * URL construction (matches the existing hardcoded links):
+ * Installed-version comparison (`versionDetection`) is intentionally off for
+ * every app: release tags are `<name>-v<base>-<patches>`, while the installed
+ * APK's versionName only contains the base app version. Obtainium cannot
+ * reconcile those formats; leaving comparison on triggers its format-mismatch
+ * warning and can hide patch-only releases. With it off, every changed release
+ * tag is treated as an update.
+ *
+ * URL construction:
  *   const settings = { ...27 fields, only `filterReleaseTitlesByRegEx`
  *                       varies per app... };
  *   const settingsStr = JSON.stringify(settings);     // (1) escaped quotes
@@ -81,7 +87,10 @@ function buildAdditionalSettings(name, exact = false) {
     trackOnly: false,
     versionExtractionRegEx: '',
     matchGroupToUse: '',
-    versionDetection: true,
+    // Release tags append the patch version, but the installed APK's
+    // versionName only carries the base app version. Comparing them cannot
+    // work consistently, so treat any new release tag as an update instead.
+    versionDetection: false,
     releaseDateAsVersion: false,
     useVersionCodeAsOSVersion: false,
     apkFilterRegEx: '',

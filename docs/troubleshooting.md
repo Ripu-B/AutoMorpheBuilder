@@ -203,11 +203,11 @@ Older workflow versions only ran automatically on `main` and could skip metadata
 
 ## Obtainium not finding updates
 
-**Symptom:** an Obtainium entry that points at this repo's Releases does not see a new release.
+**Symptom:** an Obtainium entry that points at this repo's Releases does not see a new release, or displays "Couldn't compare the source version with the installed app's version, so comparison was turned off."
 
-**Cause:** the Release Tag Filter regex or APK filter regex does not match the actual tag / filename format.
+**Cause:** the Release Tag Filter regex or APK filter regex does not match the actual tag / filename format, or installed-version comparison is enabled. Release tags are `<name>-v<base-version>-<patches-version>` (e.g. `youtube-v20.44.38-v1.24.0-dev.8`), while the installed APK's versionName only carries the base app version (plus packaging suffixes such as Gboard's `-release-arm64-v8a`). Obtainium cannot reliably reconcile those formats: it either turns comparison off with that notice or relies on accidental partial numeric matches. A `versionExtractionRegEx` that extracts only the base version is not a fix, because it makes patch-only releases look unchanged.
 
-**Fix:** set both filters per app. The release tag format is `<name>-v<base-version>-<patches-version>` (e.g. `youtube-v20.44.38-v1.24.0-dev.8`). The APK filename is `<name>-v<base-version>-<patches-version>.apk` — note the `-v` infix is required.
+**Fix:** use the generated "Add to Obtainium" link from the README; it sets `versionDetection: false`, so every new release tag (including patch-only releases) is treated as an update. For an existing entry, open the app's settings and turn off **Reconcile with installed app** (or set **Installed version matching → Match by** to **Off**), tap **Keep off** if the notice is shown, or remove the entry and add it again from the README. For filter issues, set both filters per app. The APK filename is `<name>-v<base-version>-<patches-version>.apk` — note the `-v` infix is required.
 
 | App | Release Tag Filter | APK filter |
 |-----|--------------------|------------|
@@ -219,7 +219,7 @@ Older workflow versions only ran automatically on `main` and could skip metadata
 | NZB360 | `^nzb360` | `^nzb360-v.*\.apk$` |
 | Flightradar24 | `^flightradar24` | `^flightradar24-v.*\.apk$` |
 
-A missing APK filter (or one that lacks the `-v` infix) causes Obtainium to skip every release.
+A missing APK filter (or one that lacks the `-v` infix) causes Obtainium to skip every release. If a newer upstream app version exists but the builder keeps publishing the older base version, the configured patch repository does not support the newer APK version; Obtainium can only offer releases this builder actually publishes.
 
 ---
 
