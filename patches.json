@@ -1,13 +1,39 @@
 {
-  "ShuhaibNC/morphe-patches": {
+  "gitlab:ginDoki19/gin-patches": {
     "idm.internet.download.manager": {
-      "Fake System Time": false,
-      "Hide launcher icon": false,
-      "Remove all receivers": false,
-      "Unlock PiP and Bg Play Features in Youtube": true
+      "Preset browser settings": false,
+      "Remove ads and promotions": true,
+      "Suppress browser setup prompts": false
     }
   },
   "hxreborn/morphe-patches": {
+    "ch.protonvpn.android": {
+      "AMOLED dark theme": true,
+      "Connect on Wi-Fi": true,
+      "Custom accent color": true,
+      "Disable Play Store updates": false,
+      "Disable telemetry": true,
+      "Enable guest mode": true,
+      "Floating navigation bar": true,
+      "Hide country": true,
+      "Hide real IP address": true,
+      "Hide update and feedback prompts": true,
+      "Hide upgrade promotions": true,
+      "Material 3 switches": true,
+      "Override certificate pinning": false,
+      "Pause VPN": true,
+      "Reconnect when stuck": true,
+      "Remove server change delay": true,
+      "Show free server locations": true,
+      "Split tunneling rules": true,
+      "Unlock LAN connections": true,
+      "Unlock NetShield": true,
+      "Unlock connection preferences": true,
+      "Unlock custom DNS": true,
+      "Unlock profiles": true,
+      "Unlock split tunneling": true,
+      "Warn when VPN disconnects": true
+    },
     "com.community.oneroom": {
       "Copy debug info": true,
       "Disable Play Store updates": false,
@@ -23,6 +49,33 @@
       "Spoof idle data sharing": true,
       "Sync subtitles by line": true,
       "Unlock premium": true
+    }
+  },
+  "hyzor/hyzor-morphe-patches": {
+    "com.chess": {
+      "AMOLED black": true,
+      "Accent color": true,
+      "Arcade animations": true,
+      "Arrows in games": true,
+      "Board colors": true,
+      "Clone Chess.com": false,
+      "Customize Home screen": true,
+      "Customize bottom bar": true,
+      "Disable tracking": true,
+      "GmsCore support": false,
+      "Hide Premium-only content": true,
+      "Lichess Puzzles": true,
+      "Limits as toasts": true,
+      "No ads": true,
+      "No rating prompts": true,
+      "Stockfish analysis": true,
+      "Time controls under a minute": true,
+      "Unlimited Game Review": true,
+      "Unlimited Play Coach": true,
+      "Unlock Premium content": true,
+      "Unlock all bots": true,
+      "Unlock all themes": true,
+      "hyzor's Patches settings": true
     }
   },
   "jasonwu1994/Gboard-patches": {
