@@ -1,1 +1,79 @@
-{}
+{
+  "ShuhaibNC/morphe-patches": {
+    "idm.internet.download.manager": {
+      "Fake System Time": false,
+      "Hide launcher icon": false,
+      "Remove all receivers": false,
+      "Unlock PiP and Bg Play Features in Youtube": true
+    }
+  },
+  "hxreborn/morphe-patches": {
+    "com.community.oneroom": {
+      "Copy debug info": true,
+      "Disable Play Store updates": false,
+      "Disable update prompts": true,
+      "Hide BuzzBox": true,
+      "Hide Home categories and rows": true,
+      "Hide Midnight tab": true,
+      "Hide permanent notification": true,
+      "Override certificate pinning": false,
+      "Reduce background activity": true,
+      "Remove ads": true,
+      "Save downloads to phone": true,
+      "Spoof idle data sharing": true,
+      "Sync subtitles by line": true,
+      "Unlock premium": true
+    }
+  },
+  "jasonwu1994/Gboard-patches": {
+    "dev.jason.com.google.android.inputmethod.latin": {
+      "AI Writing Tools": true,
+      "Add Gboard Signature Bypass": true,
+      "Advanced Voice Typing": true,
+      "Backup & Restore": true,
+      "Clipboard Custom Character Limit": true,
+      "Clipboard Enhancements": true,
+      "Close Proactive Suggestions": true,
+      "Custom Symbols": true,
+      "Custom Theme": true,
+      "Developer options": true,
+      "Dictionaries & Predictions": true,
+      "Emoji Kitchen Browse": true,
+      "Emojis, stickers & GIFs Tab Order": true,
+      "Enable Inline Autofill Suggestions": true,
+      "Enable OCR / Scan Text": true,
+      "Enable accessibility layout": true,
+      "Enable cursor trackpad mode": true,
+      "Enable split keyboard": true,
+      "English QWERTY Up-Flick Uppercase": true,
+      "FTP Server": true,
+      "Floating Web Search": true,
+      "Frosted Glass": true,
+      "G Logo on Spacebar": true,
+      "Grammar Checker": true,
+      "Hide Long-Press Accents": true,
+      "Incognito Mode Toggle": true,
+      "Inline Suggestions": true,
+      "Key Shape Selection": true,
+      "Keypress Vibration Intensity Control": true,
+      "Latin Globe Key Ignore Interval": true,
+      "Long-Press Editing Shortcuts": true,
+      "Package Rename": true,
+      "Rounded Keyboard Panel": true,
+      "Second Toolbar Row": true,
+      "Settings Homepage Override": true,
+      "Shift + Backspace Forward Delete": true,
+      "Show All Emoji": true,
+      "Simple Calculator": true,
+      "Snippets & Scripts": true,
+      "Swipe Down to Dismiss Keyboard": true,
+      "Toolbar Editing Buttons": true,
+      "Top Toolbar Item Count": true,
+      "Use Bluetooth Microphone": true,
+      "Web Clipboard": true,
+      "Zhuyin Bottom Row Key Sizes": true,
+      "Zhuyin Quick Traditional/Simplified Toggle": true,
+      "Zhuyin Slide Input": true
+    }
+  }
+}
